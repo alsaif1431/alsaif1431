@@ -9,7 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Saif%20Pasha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saif-pasha-59643b197)
 [![Gmail](https://img.shields.io/badge/Email-saifpashanaaz%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saifpashanaaz@gmail.com)
 ![Location](https://img.shields.io/badge/Bengaluru-India-f5c76a?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Status](https://img.shields.io/badge/Open%20to-AI%20Opportunities-3ddc97?style=for-the-badge)
 
 </div>
 
