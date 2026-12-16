@@ -1,5 +1,3 @@
-<!-- Replace YOUR_GITHUB_USERNAME below (stats cards) -->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b7cff,50:4fd8ff,100:f5c76a&height=220&section=header&text=Saif%20Pasha&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Generative%20AI%20Engineer&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Saif Pasha banner"/>
@@ -125,10 +123,10 @@ class SaifPasha:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0f1a" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0f1a" alt="languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=alsaif1431&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0f1a" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alsaif1431&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0f1a" alt="languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0d0f1a" alt="streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=alsaif1431&theme=tokyonight&hide_border=true&background=0d0f1a" alt="streak"/>
 
 </div>
 
